@@ -293,24 +293,24 @@ export const fr = {
   legal_s1_director_dt: "Directeur de la publication",
   legal_s1_email_dt: "Contact électronique",
   legal_s1_address_dt: "Adresse postale",
-  legal_s1_address_placeholder: "[À COMPLÉTER : Adresse postale complète de l'éditeur]",
+  legal_s1_address_placeholder: "59200",
   legal_s1_phone_dt: "Téléphone",
-  legal_s1_phone_placeholder: "[À COMPLÉTER : Numéro de téléphone de contact]",
+  legal_s1_phone_placeholder: "non communiqué",
 
   legal_s2_title: "2. Hébergement et nom de domaine",
   legal_s2_intro: "Le site accessible à l'adresse sulivanportefolio.live est hébergé par :",
   legal_s2_host_dt: "Hébergeur",
   legal_s2_host_placeholder:
-    "[À COMPLÉTER : Raison sociale de l'hébergeur — ex. GitHub, Inc. (GitHub Pages) ou Vercel Inc.]",
+    "Vercel Inc. | OVH SAS (France)",
   legal_s2_address_dt: "Siège social",
   legal_s2_address_placeholder:
-    "[À COMPLÉTER : Adresse complète du siège social de l'hébergeur]",
+    "340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis | 2 rue Kellermann, 59100 Roubaix, France",
   legal_s2_contact_dt: "Téléphone / Contact",
   legal_s2_contact_placeholder:
-    "[À COMPLÉTER : Numéro de téléphone ou page de contact officielle de l'hébergeur]",
+    "+1 (424) 203-1810 | +33 9 72 10 10 07",
   legal_s2_registrar_dt: "Bureau d'enregistrement",
   legal_s2_registrar_placeholder:
-    "[À COMPLÉTER : Registrar du domaine sulivanportefolio.live]",
+    "OVH SAS (France) — https://www.ovh.com/fr/",
 
   legal_s3_title: "3. Propriété intellectuelle",
   legal_s3_p1:
