@@ -655,73 +655,80 @@
 }
 
 /* Legal & GDPR Pages */
-.legal-document {
-  max-width: 72ch;
+.legal-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
 }
 
-.legal-section {
-  padding: var(--space-6) 0;
+.legal-lead {
+  font-size: var(--text-base);
+  color: var(--ink-secondary);
+  line-height: 1.65;
+}
+
+.legal-card-dl {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  padding: 0 var(--space-5);
+}
+
+.legal-dl-row {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: baseline;
+  padding: var(--space-4) 0;
   border-bottom: 1px solid var(--border);
 }
 
-.legal-section:first-child {
-  padding-top: 0;
-}
-
-.legal-section:last-child {
+.legal-dl-row:last-child {
   border-bottom: none;
 }
 
-.legal-section h2 {
-  font-family: var(--font-serif);
-  font-size: var(--text-xl);
-  font-weight: 400;
-  color: var(--ink);
-  margin-bottom: var(--space-3);
-}
-
-.legal-section p {
-  font-size: var(--text-sm);
-  color: var(--ink-secondary);
-  line-height: 1.7;
-}
-
-.legal-section p + p {
-  margin-top: var(--space-3);
-}
-
-.legal-dl {
-  margin-top: var(--space-3);
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  gap: var(--space-2) var(--space-4);
-  font-size: var(--text-sm);
-}
-
-.legal-dl dt {
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.legal-dl dd {
-  color: var(--ink-secondary);
-}
-
-.legal-placeholder {
+.legal-dl-row dt {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  padding: 0.1rem 0.4rem;
-  background-color: var(--accent-subtle);
-  color: var(--accent);
-  border: 1px dashed var(--accent);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.legal-dl-row dd {
+  font-size: var(--text-sm);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.legal-prose-card {
+  padding: var(--space-5) var(--space-6);
+  border: 1px solid var(--border);
   border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+}
+
+.legal-prose-card p {
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  line-height: 1.75;
+}
+
+.legal-prose-card p + p {
+  margin-top: var(--space-3);
 }
 
 .legal-list {
   margin-top: var(--space-3);
+  margin-bottom: var(--space-3);
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
+}
+
+.legal-list:last-child {
+  margin-bottom: 0;
 }
 
 .legal-list li {

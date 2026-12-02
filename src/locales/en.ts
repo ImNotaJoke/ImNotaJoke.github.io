@@ -295,24 +295,21 @@ export const en: Record<TranslationKey, string> = {
   legal_s1_director_dt: "Publication Director",
   legal_s1_email_dt: "Email contact",
   legal_s1_address_dt: "Postal address",
-  legal_s1_address_placeholder: "[À COMPLÉTER : Publisher full postal address]",
+  legal_s1_address_placeholder: "59200",
   legal_s1_phone_dt: "Telephone",
-  legal_s1_phone_placeholder: "[À COMPLÉTER : Publisher contact phone number]",
+  legal_s1_phone_placeholder: "Not disclosed",
 
   legal_s2_title: "2. Hosting & Domain",
   legal_s2_intro: "The website accessible at sulivanportefolio.live is hosted by:",
   legal_s2_host_dt: "Hosting provider",
-  legal_s2_host_placeholder:
-    "[À COMPLÉTER : Hosting company legal name — e.g. GitHub, Inc. (GitHub Pages) or Vercel Inc.]",
+  legal_s2_host_placeholder: "Vercel Inc. | OVH SAS (France)",
   legal_s2_address_dt: "Registered office",
   legal_s2_address_placeholder:
-    "[À COMPLÉTER : Hosting provider full corporate address]",
+    "340 S Lemon Ave #4133, Walnut, CA 91789, United States | 2 rue Kellermann, 59100 Roubaix, France",
   legal_s2_contact_dt: "Phone / Contact",
-  legal_s2_contact_placeholder:
-    "[À COMPLÉTER : Hosting provider official phone number or contact URL]",
+  legal_s2_contact_placeholder: "+1 (424) 203-1810 | +33 9 72 10 10 07",
   legal_s2_registrar_dt: "Domain registrar",
-  legal_s2_registrar_placeholder:
-    "[À COMPLÉTER : Domain registrar for sulivanportefolio.live]",
+  legal_s2_registrar_placeholder: "OVH SAS (France) — https://www.ovh.com/",
 
   legal_s3_title: "3. Intellectual Property",
   legal_s3_p1:

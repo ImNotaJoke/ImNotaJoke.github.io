@@ -2,6 +2,10 @@ import { useEffect } from "react";
 import { PROFILE } from "../data/portfolio";
 import { useTranslation } from "../locales";
 
+function cleanSectionTitle(raw: string): string {
+  return raw.replace(/^\d+\.\s*/, "");
+}
+
 export default function LegalNotice() {
   const { t } = useTranslation();
 
@@ -17,91 +21,134 @@ export default function LegalNotice() {
         <p className="page-subtitle">{t("legal_subtitle")}</p>
       </header>
 
-      <div className="legal-document">
-        <section className="legal-section">
-          <h2>{t("legal_s1_title")}</h2>
-          <p>{t("legal_s1_intro")}</p>
+      {/* 01 — Publisher */}
+      <section
+        className="editorial-section"
+        style={{ borderTop: "none", paddingTop: 0 }}
+      >
+        <div className="editorial-grid">
+          <aside className="section-aside">
+            <span className="eyebrow">01 / LCEN</span>
+            <h2 className="section-title">
+              {cleanSectionTitle(t("legal_s1_title"))}
+            </h2>
+          </aside>
 
-          <dl className="legal-dl">
-            <dt>{t("legal_s1_name_dt")}</dt>
-            <dd>{PROFILE.fullName}</dd>
+          <div className="legal-body">
+            <p className="legal-lead">{t("legal_s1_intro")}</p>
 
-            <dt>{t("legal_s1_status_dt")}</dt>
-            <dd>{t("legal_s1_status_dd")}</dd>
+            <dl className="legal-card-dl">
+              <div className="legal-dl-row">
+                <dt>{t("legal_s1_name_dt")}</dt>
+                <dd>{PROFILE.fullName}</dd>
+              </div>
 
-            <dt>{t("legal_s1_director_dt")}</dt>
-            <dd>{PROFILE.fullName}</dd>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s1_status_dt")}</dt>
+                <dd>{t("legal_s1_status_dd")}</dd>
+              </div>
 
-            <dt>{t("legal_s1_email_dt")}</dt>
-            <dd>
-              <a href={`mailto:${PROFILE.email}`} className="text-link">
-                {PROFILE.email}
-              </a>
-            </dd>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s1_director_dt")}</dt>
+                <dd>{PROFILE.fullName}</dd>
+              </div>
 
-            <dt>{t("legal_s1_address_dt")}</dt>
-            <dd>
-              <span className="legal-placeholder">
-                {t("legal_s1_address_placeholder")}
-              </span>
-            </dd>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s1_email_dt")}</dt>
+                <dd>
+                  <a href={`mailto:${PROFILE.email}`} className="text-link">
+                    {PROFILE.email}
+                  </a>
+                </dd>
+              </div>
 
-            <dt>{t("legal_s1_phone_dt")}</dt>
-            <dd>
-              <span className="legal-placeholder">
-                {t("legal_s1_phone_placeholder")}
-              </span>
-            </dd>
-          </dl>
-        </section>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s1_address_dt")}</dt>
+                <dd>{t("legal_s1_address_placeholder")}</dd>
+              </div>
 
-        <section className="legal-section">
-          <h2>{t("legal_s2_title")}</h2>
-          <p>{t("legal_s2_intro")}</p>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s1_phone_dt")}</dt>
+                <dd>{t("legal_s1_phone_placeholder")}</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
 
-          <dl className="legal-dl">
-            <dt>{t("legal_s2_host_dt")}</dt>
-            <dd>
-              <span className="legal-placeholder">
-                {t("legal_s2_host_placeholder")}
-              </span>
-            </dd>
+      {/* 02 — Hosting & Domain */}
+      <section className="editorial-section">
+        <div className="editorial-grid">
+          <aside className="section-aside">
+            <span className="eyebrow">02 / Infrastructure</span>
+            <h2 className="section-title">
+              {cleanSectionTitle(t("legal_s2_title"))}
+            </h2>
+          </aside>
 
-            <dt>{t("legal_s2_address_dt")}</dt>
-            <dd>
-              <span className="legal-placeholder">
-                {t("legal_s2_address_placeholder")}
-              </span>
-            </dd>
+          <div className="legal-body">
+            <p className="legal-lead">{t("legal_s2_intro")}</p>
 
-            <dt>{t("legal_s2_contact_dt")}</dt>
-            <dd>
-              <span className="legal-placeholder">
-                {t("legal_s2_contact_placeholder")}
-              </span>
-            </dd>
+            <dl className="legal-card-dl">
+              <div className="legal-dl-row">
+                <dt>{t("legal_s2_host_dt")}</dt>
+                <dd>{t("legal_s2_host_placeholder")}</dd>
+              </div>
 
-            <dt>{t("legal_s2_registrar_dt")}</dt>
-            <dd>
-              <span className="legal-placeholder">
-                {t("legal_s2_registrar_placeholder")}
-              </span>
-            </dd>
-          </dl>
-        </section>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s2_address_dt")}</dt>
+                <dd>{t("legal_s2_address_placeholder")}</dd>
+              </div>
 
-        <section className="legal-section">
-          <h2>{t("legal_s3_title")}</h2>
-          <p>{t("legal_s3_p1")}</p>
-          <p>{t("legal_s3_p2")}</p>
-        </section>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s2_contact_dt")}</dt>
+                <dd className="mono" style={{ fontSize: "var(--text-xs)" }}>
+                  {t("legal_s2_contact_placeholder")}
+                </dd>
+              </div>
 
-        <section className="legal-section">
-          <h2>{t("legal_s4_title")}</h2>
-          <p>{t("legal_s4_p1")}</p>
-          <p>{t("legal_s4_p2")}</p>
-        </section>
-      </div>
+              <div className="legal-dl-row">
+                <dt>{t("legal_s2_registrar_dt")}</dt>
+                <dd>{t("legal_s2_registrar_placeholder")}</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      {/* 03 — Intellectual Property */}
+      <section className="editorial-section">
+        <div className="editorial-grid">
+          <aside className="section-aside">
+            <span className="eyebrow">03 / Droits</span>
+            <h2 className="section-title">
+              {cleanSectionTitle(t("legal_s3_title"))}
+            </h2>
+          </aside>
+
+          <div className="legal-prose-card">
+            <p>{t("legal_s3_p1")}</p>
+            <p>{t("legal_s3_p2")}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 04 — Liability & External Links */}
+      <section className="editorial-section">
+        <div className="editorial-grid">
+          <aside className="section-aside">
+            <span className="eyebrow">04 / Périmètre</span>
+            <h2 className="section-title">
+              {cleanSectionTitle(t("legal_s4_title"))}
+            </h2>
+          </aside>
+
+          <div className="legal-prose-card">
+            <p>{t("legal_s4_p1")}</p>
+            <p>{t("legal_s4_p2")}</p>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
