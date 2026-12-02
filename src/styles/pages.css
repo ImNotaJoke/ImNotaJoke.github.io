@@ -776,16 +776,13 @@
 
 @media (max-width: 600px) {
   .project-card,
-  .contact-form-card {
+  .contact-form-card,
+  .legal-prose-card {
     padding: var(--space-5);
   }
 
-  .legal-dl {
+  .legal-dl-row {
     grid-template-columns: 1fr;
-    gap: 0.15rem;
-  }
-
-  .legal-dl dd {
-    margin-bottom: var(--space-3);
+    gap: 0.25rem;
   }
 }

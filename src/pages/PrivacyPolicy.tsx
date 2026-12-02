@@ -6,7 +6,7 @@ function cleanSectionTitle(raw: string): string {
 }
 
 export default function PrivacyPolicy() {
-  const { t } = useTranslation();
+  const { lang, t } = useTranslation();
 
   useEffect(() => {
     document.title = t("title_privacy");
@@ -26,7 +26,9 @@ export default function PrivacyPolicy() {
       >
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">01 / RGPD</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "01 / RGPD" : "01 / GDPR"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("privacy_s1_title"))}
             </h2>
@@ -40,7 +42,9 @@ export default function PrivacyPolicy() {
       <section className="editorial-section">
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">02 / Finalités</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "02 / Finalités" : "02 / Purpose"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("privacy_s2_title"))}
             </h2>
@@ -60,7 +64,9 @@ export default function PrivacyPolicy() {
       <section className="editorial-section">
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">03 / Sous-traitants</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "03 / Sous-traitants" : "03 / Sub-processors"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("privacy_s3_title"))}
             </h2>
@@ -78,7 +84,9 @@ export default function PrivacyPolicy() {
       <section className="editorial-section">
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">04 / Stockage local</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "04 / Stockage local" : "04 / Local Storage"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("privacy_s4_title"))}
             </h2>
@@ -98,7 +106,9 @@ export default function PrivacyPolicy() {
       <section className="editorial-section">
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">05 / Conservation</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "05 / Conservation" : "05 / Retention"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("privacy_s5_title"))}
             </h2>
@@ -112,7 +122,9 @@ export default function PrivacyPolicy() {
       <section className="editorial-section">
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">06 / Droits CNIL</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "06 / Droits CNIL" : "06 / Your Rights"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("privacy_s6_title"))}
             </h2>

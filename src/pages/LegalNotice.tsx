@@ -7,7 +7,7 @@ function cleanSectionTitle(raw: string): string {
 }
 
 export default function LegalNotice() {
-  const { t } = useTranslation();
+  const { lang, t } = useTranslation();
 
   useEffect(() => {
     document.title = t("title_legal");
@@ -120,7 +120,9 @@ export default function LegalNotice() {
       <section className="editorial-section">
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">03 / Droits</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "03 / Droits" : "03 / Rights"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("legal_s3_title"))}
             </h2>
@@ -137,7 +139,9 @@ export default function LegalNotice() {
       <section className="editorial-section">
         <div className="editorial-grid">
           <aside className="section-aside">
-            <span className="eyebrow">04 / Périmètre</span>
+            <span className="eyebrow">
+              {lang === "fr" ? "04 / Périmètre" : "04 / Scope"}
+            </span>
             <h2 className="section-title">
               {cleanSectionTitle(t("legal_s4_title"))}
             </h2>
