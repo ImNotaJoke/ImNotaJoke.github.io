@@ -12,7 +12,7 @@ export const en: Record<TranslationKey, string> = {
   // Header & Navigation
   brand_role: "CS Undergraduate · Lille",
   nav_home: "Home",
-  nav_about: "Background",
+  nav_about: "About",
   nav_projects: "Projects",
   nav_contact: "Contact",
   nav_cv_short: "Resume (PDF)",
@@ -37,15 +37,22 @@ export const en: Record<TranslationKey, string> = {
   hero_meta_experience_label: "Recent experience",
   hero_meta_experience_value: "IT Software Intern — Militzer & Munch France (2026)",
 
-  // Home — Section 01: Selected Work
-  home_projects_index: "01 / Selected Work",
+  // Home — Section 01: Core Stack & Skills
+  home_skills_index: "01 / Core Stack",
+  home_skills_title: "Technologies & tools",
+  home_skills_lead:
+    "Technical stack practiced across university coursework, IT internship work, and personal projects.",
+  home_skills_all_link: "Explore detailed hard skills & soft skills",
+
+  // Home — Section 02: Selected Work
+  home_projects_index: "02 / Selected Work",
   home_projects_title: "Featured projects",
   home_projects_lead:
     "Three distinct environments: corporate IT operations, an overnight national hackathon, and academic web engineering.",
   home_projects_all_link: "Read full case studies and repository index",
 
   // Home & About — Applied AI Section
-  ai_section_index: "02 / Engineering & AI",
+  ai_section_index: "03 / Engineering & AI",
   ai_section_title: "Pragmatic AI integration",
   ai_section_lead:
     "Approaching AI as a concrete software engineering capability: tooling, workflow orchestration, and controlled API integration.",
@@ -66,8 +73,8 @@ export const en: Record<TranslationKey, string> = {
   ai_pillar_4_desc:
     "Systematic verification of generated code and strict exclusion of credentials, secrets, or personal data from external prompts in accordance with GDPR rules.",
 
-  // Home — Section 03: GitHub Repositories
-  home_repos_index: "03 / Source Code",
+  // Home — Section 04: GitHub Repositories
+  home_repos_index: "04 / Source Code",
   home_repos_title: "Recent GitHub activity",
   home_repos_lead:
     "Latest public repositories updated on GitHub, fetched dynamically with local browser caching.",
@@ -157,26 +164,90 @@ export const en: Record<TranslationKey, string> = {
     "Alongside my degree, I actively study pragmatic AI integration for software development and automation — always ensuring I understand and verify the underlying code. Outside computing, I practice photography and follow PC hardware architecture and editorial design.",
   about_portrait_caption: "Sulivan Cerdan",
 
-  about_skills_index: "02 / Core Stack",
+  about_skills_index: "02 / Hard Skills",
   about_skills_title: "Technical skills",
   about_skills_lead:
-    "Technologies practiced across university coursework, IT internship work, and personal builds.",
-  skill_group_1_title: "Web & Software Development",
-  skill_group_1_desc:
-    "Typed front-end interfaces, object-oriented application logic, and Node.js back-end services.",
-  skill_group_2_title: "Systems, Data & Containers",
-  skill_group_2_desc:
-    "Relational database design, Linux server administration, and reproducible Docker environments.",
-  skill_group_3_title: "Tooling, Workflows & Automation",
-  skill_group_3_desc:
-    "Collaborative Git workflows, cross-service orchestration, and REST / AI API integration.",
+    "Languages, operating systems, databases, and tooling practiced during my CS degree, IT internship, and personal projects.",
 
-  about_ai_index: "03 / Continuous Training",
+  hs_java_short: "Object-oriented programming",
+  hs_java_desc:
+    "Object-oriented design (classes, inheritance, interfaces), JavaFX, data structures, and software design patterns.",
+  hs_js_short: "Web & async programming",
+  hs_js_desc:
+    "ES6+ JavaScript, asynchronous workflows, DOM manipulation, and REST API integration.",
+  hs_ts_short: "Static typing",
+  hs_ts_desc:
+    "Strict data contracts, typed interfaces, and maintainable modular front-end codebases.",
+  hs_react_short: "Component architecture",
+  hs_react_desc:
+    "Reusable component design, custom hooks, SPA routing, and multi-language state management.",
+  hs_node_short: "Back-end & internal tooling",
+  hs_node_desc:
+    "Building internal services, automation scripts, and server-side data processing in production.",
+  hs_html_short: "Semantic web structure",
+  hs_html_desc:
+    "Clean, accessible, standards-compliant HTML5 markup for web applications and forms.",
+  hs_css_short: "Responsive layout & styling",
+  hs_css_desc:
+    "Responsive CSS Grid and Flexbox layouts, design tokens, and clean typographic systems.",
+  hs_sql_short: "Relational databases",
+  hs_sql_desc:
+    "Relational schema modeling, complex joins, transaction handling, and query optimization.",
+  hs_docker_short: "Containerization",
+  hs_docker_desc:
+    "Building reproducible container images, isolating application services, and streamlining deployments.",
+  hs_linux_short: "System administration",
+  hs_linux_desc:
+    "Linux environment administration, permissions, processes, system services, and server maintenance.",
+  hs_bash_short: "Shell scripting",
+  hs_bash_desc:
+    "Automating system tasks, deployment scripts, and everyday command-line Unix workflows.",
+  hs_n8n_short: "Workflow orchestration",
+  hs_n8n_desc:
+    "Designing cross-service automation pipelines connecting webhooks, SQL databases, and REST APIs.",
+  hs_git_short: "Version control",
+  hs_git_desc:
+    "Distributed source control, clean branching strategies, merges, and conflict resolution.",
+  hs_github_short: "Collaborative platforms",
+  hs_github_desc:
+    "Team collaboration across GitHub and GitLab: code reviews, issue tracking, documentation, and CI/CD.",
+
+  about_soft_index: "03 / Soft Skills",
+  about_soft_title: "Interpersonal skills",
+  about_soft_lead:
+    "Working habits and interpersonal strengths developed through team projects and corporate IT experience.",
+
+  ss_1_title: "Clear communication",
+  ss_1_short: "Explain clearly",
+  ss_1_desc:
+    "Explaining technical concepts and trade-offs clearly to both non-technical stakeholders and engineering teammates.",
+  ss_2_title: "Patience & perseverance",
+  ss_2_short: "Methodical debugging",
+  ss_2_desc:
+    "Staying methodical and composed when investigating complex bugs or navigating unfamiliar legacy code.",
+  ss_3_title: "Active listening",
+  ss_3_short: "Collaboration",
+  ss_3_desc:
+    "Carefully integrating user feedback, code review suggestions, and operational requirements.",
+  ss_4_title: "Teamwork",
+  ss_4_short: "Group delivery",
+  ss_4_desc:
+    "Coordinating effectively on shared repositories, splitting deliverables cleanly, and meeting team deadlines.",
+  ss_5_title: "Autonomy",
+  ss_5_short: "Initiative",
+  ss_5_desc:
+    "Unblocking technical problems independently through official documentation, structured testing, and research.",
+  ss_6_title: "Technical curiosity",
+  ss_6_short: "Continuous learning",
+  ss_6_desc:
+    "Steady, self-driven exploration of new tools, system architectures, and modern engineering workflows.",
+
+  about_ai_index: "04 / Continuous Training",
   about_ai_title: "Applied AI in software engineering",
   about_ai_lead:
     "Treating AI as a controlled engineering tool rather than an unverified black box.",
 
-  about_timeline_index: "04 / Timeline",
+  about_timeline_index: "05 / Timeline",
   about_timeline_title: "Experience & Education",
   about_timeline_lead:
     "Professional and academic milestones from my technical baccalaureate through my second year of Computer Science.",

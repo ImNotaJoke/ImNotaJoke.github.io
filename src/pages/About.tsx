@@ -1,6 +1,12 @@
 import { useEffect } from "react";
 import AiSectionContent from "../components/AiSectionContent";
-import { PROFILE, SKILL_GROUPS, TIMELINE_ENTRIES } from "../data/portfolio";
+import TechIcon from "../components/TechIcon";
+import {
+  HARD_SKILLS,
+  PROFILE,
+  SOFT_SKILLS,
+  TIMELINE_ENTRIES,
+} from "../data/portfolio";
 import { useTranslation, type TranslationKey } from "../locales";
 
 export default function About() {
@@ -19,7 +25,10 @@ export default function About() {
       </header>
 
       {/* 01 — Presentation */}
-      <section className="editorial-section" style={{ borderTop: "none", paddingTop: 0 }}>
+      <section
+        className="editorial-section"
+        style={{ borderTop: "none", paddingTop: 0 }}
+      >
         <div className="editorial-grid">
           <aside className="section-aside">
             <span className="eyebrow">{t("about_bio_index")}</span>
@@ -50,8 +59,8 @@ export default function About() {
         </div>
       </section>
 
-      {/* 02 — Technical Stack */}
-      <section className="editorial-section" id="skills">
+      {/* 02 — Hard Skills (with Logos) */}
+      <section className="editorial-section" id="hard-skills">
         <div className="editorial-grid">
           <aside className="section-aside">
             <span className="eyebrow">{t("about_skills_index")}</span>
@@ -59,29 +68,64 @@ export default function About() {
             <p className="section-lead">{t("about_skills_lead")}</p>
           </aside>
 
-          <div className="skill-groups">
-            {SKILL_GROUPS.map((group) => (
-              <article key={group.id} className="skill-group-card">
-                <h3 className="skill-group-title">
-                  {t(group.titleKey as TranslationKey)}
-                </h3>
-                <p className="skill-group-desc">
-                  {t(group.descKey as TranslationKey)}
+          <div className="skills-cards-grid">
+            {HARD_SKILLS.map((skill) => (
+              <article key={skill.id} className="skill-item-card">
+                <div className="skill-item-header">
+                  <div className="skill-logo-box">
+                    <TechIcon id={skill.icon} size={22} />
+                  </div>
+                  <div className="skill-item-titles">
+                    <h3 className="skill-item-name">{skill.name}</h3>
+                    <span className="skill-item-short">
+                      {t(skill.shortKey as TranslationKey)}
+                    </span>
+                  </div>
+                </div>
+                <p className="skill-item-desc">
+                  {t(skill.descKey as TranslationKey)}
                 </p>
-                <ul className="tag-list">
-                  {group.items[lang].map((item) => (
-                    <li key={item} className="tag">
-                      {item}
-                    </li>
-                  ))}
-                </ul>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 03 — Continuous Training: Applied AI */}
+      {/* 03 — Soft Skills */}
+      <section className="editorial-section" id="soft-skills">
+        <div className="editorial-grid">
+          <aside className="section-aside">
+            <span className="eyebrow">{t("about_soft_index")}</span>
+            <h2 className="section-title">{t("about_soft_title")}</h2>
+            <p className="section-lead">{t("about_soft_lead")}</p>
+          </aside>
+
+          <div className="skills-cards-grid">
+            {SOFT_SKILLS.map((skill) => (
+              <article key={skill.id} className="skill-item-card">
+                <div className="skill-item-header">
+                  <div className="skill-logo-box soft">
+                    <TechIcon id={skill.icon} size={20} />
+                  </div>
+                  <div className="skill-item-titles">
+                    <h3 className="skill-item-name">
+                      {t(skill.titleKey as TranslationKey)}
+                    </h3>
+                    <span className="skill-item-short">
+                      {t(skill.shortKey as TranslationKey)}
+                    </span>
+                  </div>
+                </div>
+                <p className="skill-item-desc">
+                  {t(skill.descKey as TranslationKey)}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 04 — Continuous Training: Applied AI */}
       <section className="editorial-section" id="ai-training">
         <div className="editorial-grid">
           <aside className="section-aside">
@@ -94,7 +138,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* 04 — Experience & Academic Timeline */}
+      {/* 05 — Experience & Academic Timeline */}
       <section className="editorial-section" id="timeline">
         <div className="editorial-grid">
           <aside className="section-aside">

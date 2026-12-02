@@ -343,30 +343,107 @@
   justify-content: space-between;
 }
 
-/* Skills Matrix */
-.skill-groups {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
+/* Skills — Home Stack Chips & About Hard/Soft Skill Cards */
+.home-stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: var(--space-3);
 }
 
-.skill-group-card {
+.home-stack-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  transition: border-color var(--duration-fast) var(--ease-out),
+    background-color var(--duration-fast) var(--ease-out);
+}
+
+.home-stack-chip:hover {
+  border-color: var(--ink);
+  background-color: var(--bg-elevated);
+}
+
+.home-stack-chip-name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.skills-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.skill-item-card {
   padding: var(--space-5);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   background-color: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: border-color var(--duration-fast) var(--ease-out);
 }
 
-.skill-group-title {
+.skill-item-card:hover {
+  border-color: var(--ink);
+}
+
+.skill-item-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.skill-logo-box {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+.skill-logo-box.soft {
+  color: var(--accent);
+}
+
+.skill-item-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.skill-item-name {
   font-size: var(--text-base);
   font-weight: 600;
+  color: var(--ink);
+  line-height: 1.25;
 }
 
-.skill-group-desc {
-  margin-top: var(--space-1);
-  margin-bottom: var(--space-4);
+.skill-item-short {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.skill-item-desc {
   font-size: var(--text-sm);
   color: var(--ink-secondary);
+  line-height: 1.6;
 }
 
 /* Timeline */
@@ -754,6 +831,7 @@
   }
 
   .ai-pillars-grid,
+  .skills-cards-grid,
   .project-specs,
   .contact-layout {
     grid-template-columns: 1fr;

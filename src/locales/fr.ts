@@ -10,7 +10,7 @@ export const fr = {
   // Header & Navigation
   brand_role: "BUT Informatique · Lille",
   nav_home: "Accueil",
-  nav_about: "Parcours",
+  nav_about: "À propos",
   nav_projects: "Projets",
   nav_contact: "Contact",
   nav_cv_short: "CV (PDF)",
@@ -35,15 +35,22 @@ export const fr = {
   hero_meta_experience_label: "Expérience récente",
   hero_meta_experience_value: "Stage IT — Militzer & Munch France (2026)",
 
-  // Home — Section 01: Selected Work
-  home_projects_index: "01 / Réalisations",
+  // Home — Section 01: Core Stack & Skills
+  home_skills_index: "01 / Compétences",
+  home_skills_title: "Technologies & outils",
+  home_skills_lead:
+    "Socle technique pratiqué en formation universitaire, en stage IT et sur projets personnels.",
+  home_skills_all_link: "Voir le détail des hard skills & soft skills",
+
+  // Home — Section 02: Selected Work
+  home_projects_index: "02 / Réalisations",
   home_projects_title: "Projets sélectionnés",
   home_projects_lead:
     "Trois contextes complémentaires : environnement IT d'entreprise, hackathon national sous contrainte de temps et conception web académique.",
   home_projects_all_link: "Voir tous les projets et l'analyse détaillée",
 
   // Home & About — Applied AI Section
-  ai_section_index: "02 / Ingénierie & IA",
+  ai_section_index: "03 / Ingénierie & IA",
   ai_section_title: "Intégration pragmatique de l'IA",
   ai_section_lead:
     "Une approche d'ingénierie concrète : outillage, automatisation et intégration technique maîtrisée.",
@@ -64,8 +71,8 @@ export const fr = {
   ai_pillar_4_desc:
     "Vérification systématique du code généré, exclusion stricte des secrets et des données personnelles dans les requêtes externes, dans le respect du RGPD.",
 
-  // Home — Section 03: GitHub Repositories
-  home_repos_index: "03 / Code source",
+  // Home — Section 04: GitHub Repositories
+  home_repos_index: "04 / Code source",
   home_repos_title: "Activité GitHub récente",
   home_repos_lead:
     "Derniers dépôts publics mis à jour sur GitHub, récupérés dynamiquement avec mise en cache locale.",
@@ -155,26 +162,90 @@ export const fr = {
     "En parallèle de ma formation académique, j'approfondis l'usage pragmatique des outils d'IA appliqués au développement et à l'automatisation — avec le souci constant de comprendre ce qui s'exécute sous le capot. En dehors de l'informatique, je pratique la photographie et m'intéresse à l'architecture matérielle PC ainsi qu'au design éditorial.",
   about_portrait_caption: "Sulivan Cerdan",
 
-  about_skills_index: "02 / Socle technique",
-  about_skills_title: "Compétences",
+  about_skills_index: "02 / Hard Skills",
+  about_skills_title: "Compétences techniques",
   about_skills_lead:
-    "Technologies pratiquées en formation universitaire, en stage IT et sur projets personnels.",
-  skill_group_1_title: "Développement Web & Logiciel",
-  skill_group_1_desc:
-    "Conception d'interfaces réactives typées, logique métier orientée objet et services back-end.",
-  skill_group_2_title: "Systèmes, Données & Conteneurisation",
-  skill_group_2_desc:
-    "Modélisation relationnelle, administration de serveurs Linux et isolation d'environnements applicatifs.",
-  skill_group_3_title: "Outillage, Flux & Automatisation",
-  skill_group_3_desc:
-    "Gestion de versions collaborative, orchestration de flux inter-applicatifs et intégration d'API.",
+    "Langages, systèmes, bases de données et outils pratiqués en BUT Informatique, en stage IT et sur projets personnels.",
 
-  about_ai_index: "03 / Formation continue",
+  hs_java_short: "Programmation orientée objet",
+  hs_java_desc:
+    "Conception orientée objet (classes, héritage, interfaces), JavaFX, structures de données et patrons de conception.",
+  hs_js_short: "Logique web & asynchrone",
+  hs_js_desc:
+    "JavaScript ES6+, programmation asynchrone, manipulation du DOM et consommation d'API REST.",
+  hs_ts_short: "Typage statique",
+  hs_ts_desc:
+    "Sécurisation des contrats de données, interfaces strictes et structuration d'applications front-end maintenables.",
+  hs_react_short: "Interfaces modulaires",
+  hs_react_desc:
+    "Architecture par composants réutilisables, hooks personnalisés, routage SPA et internationalisation.",
+  hs_node_short: "Services & outillage serveur",
+  hs_node_desc:
+    "Développement d'outils internes, scripts d'automatisation et traitements back-end en entreprise.",
+  hs_html_short: "Structure web sémantique",
+  hs_html_desc:
+    "Balisage HTML5 propre, accessible et structuré pour les interfaces web et formulaires.",
+  hs_css_short: "Mise en page & design",
+  hs_css_desc:
+    "Grilles responsives CSS Grid / Flexbox, variables CSS et systèmes typographiques sobres.",
+  hs_sql_short: "Bases relationnelles",
+  hs_sql_desc:
+    "Modélisation de schémas relationnels, jointures, gestion des transactions et optimisation de requêtes.",
+  hs_docker_short: "Conteneurisation",
+  hs_docker_desc:
+    "Création d'images reproductibles, isolation de services applicatifs et déploiement en conteneurs.",
+  hs_linux_short: "Administration système",
+  hs_linux_desc:
+    "Exploitation d'environnements Linux, gestion des permissions, processus, services et configuration serveur.",
+  hs_bash_short: "Scripting shell",
+  hs_bash_desc:
+    "Automatisation de tâches système, scripts d'administration et maîtrise des utilitaires en ligne de commande Unix.",
+  hs_n8n_short: "Automatisation de flux",
+  hs_n8n_desc:
+    "Orchestration de workflows inter-applicatifs connectant webhooks, bases SQL et API métiers.",
+  hs_git_short: "Contrôle de version",
+  hs_git_desc:
+    "Suivi de code source, travail par branches, fusions propres et résolution méthodique de conflits.",
+  hs_github_short: "Plateformes collaboratives",
+  hs_github_desc:
+    "Travail d'équipe sur GitHub et GitLab : revues de code, suivi d'issues, documentation et déploiement.",
+
+  about_soft_index: "03 / Soft Skills",
+  about_soft_title: "Compétences humaines",
+  about_soft_lead:
+    "Qualités relationnelles et méthodes de travail développées en projets collectifs et en environnement IT.",
+
+  ss_1_title: "Communication client & équipe",
+  ss_1_short: "Expliquer clairement",
+  ss_1_desc:
+    "Capacité à vulgariser un choix ou une contrainte technique auprès d'interlocuteurs non techniques comme d'équipes IT.",
+  ss_2_title: "Patience & persévérance",
+  ss_2_short: "Rigueur de diagnostic",
+  ss_2_desc:
+    "Méthode et calme face aux débogages complexes ou à l'analyse d'un code existant exigeant.",
+  ss_3_title: "Écoute active",
+  ss_3_short: "Collaboration",
+  ss_3_desc:
+    "Prise en compte attentive des retours utilisateurs, des revues de code et des besoins réels du terrain.",
+  ss_4_title: "Travail d'équipe",
+  ss_4_short: "Projets collectifs",
+  ss_4_desc:
+    "Organisation efficace sur les SAÉ et projets de groupe : répartition claire, entraide et respect des délais.",
+  ss_5_title: "Autonomie",
+  ss_5_short: "Initiative",
+  ss_5_desc:
+    "Capacité à avancer en indépendance en s'appuyant sur la documentation officielle, les tests et l'expérimentation.",
+  ss_6_title: "Curiosité technique",
+  ss_6_short: "Apprentissage continu",
+  ss_6_desc:
+    "Veille régulière et montée en compétence volontaire sur de nouveaux outils, systèmes et workflows.",
+
+  about_ai_index: "04 / Formation continue",
   about_ai_title: "IA appliquée au développement",
   about_ai_lead:
     "Intégrer l'IA comme un levier technique maîtrisé plutôt que comme une boîte noire.",
 
-  about_timeline_index: "04 / Chronologie",
+  about_timeline_index: "05 / Chronologie",
   about_timeline_title: "Expérience & Formation",
   about_timeline_lead:
     "Évolution professionnelle et académique depuis le baccalauréat technologique jusqu'à la deuxième année de BUT.",

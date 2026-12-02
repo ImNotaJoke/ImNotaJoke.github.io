@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 import AiSectionContent from "../components/AiSectionContent";
 import ProjectCard from "../components/ProjectCard";
 import RepoList from "../components/RepoList";
-import { FEATURED_PROJECTS, PROFILE } from "../data/portfolio";
+import TechIcon from "../components/TechIcon";
+import { FEATURED_PROJECTS, HARD_SKILLS, PROFILE } from "../data/portfolio";
 import { useGitHubRepos } from "../hooks/useGitHubRepos";
 import { useTranslation } from "../locales";
 
@@ -61,7 +62,42 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 01 — Featured Projects */}
+      {/* 01 — Core Technical Stack with Logos */}
+      <section className="editorial-section" id="skills-preview">
+        <div className="editorial-grid">
+          <aside className="section-aside">
+            <span className="eyebrow">{t("home_skills_index")}</span>
+            <h2 className="section-title">{t("home_skills_title")}</h2>
+            <p className="section-lead">{t("home_skills_lead")}</p>
+          </aside>
+
+          <div>
+            <div className="home-stack-grid">
+              {HARD_SKILLS.map((skill) => (
+                <Link
+                  key={skill.id}
+                  to="/about#hard-skills"
+                  className="home-stack-chip"
+                >
+                  <TechIcon id={skill.icon} size={22} />
+                  <span className="home-stack-chip-name">{skill.name}</span>
+                </Link>
+              ))}
+            </div>
+
+            <div className="section-cta-row">
+              <Link to="/about#hard-skills" className="text-link">
+                <span>{t("home_skills_all_link")}</span>
+                <span className="arrow" aria-hidden="true">
+                  →
+                </span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 02 — Featured Projects */}
       <section className="editorial-section" id="projects-preview">
         <div className="editorial-grid">
           <aside className="section-aside">
@@ -89,7 +125,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 02 — Applied AI & Software Engineering */}
+      {/* 03 — Applied AI & Software Engineering */}
       <section className="editorial-section" id="applied-ai">
         <div className="editorial-grid">
           <aside className="section-aside">
@@ -102,7 +138,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 03 — Recent GitHub Repositories */}
+      {/* 04 — Recent GitHub Repositories */}
       <section className="editorial-section" id="github-activity">
         <div className="editorial-grid">
           <aside className="section-aside">

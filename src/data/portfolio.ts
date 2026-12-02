@@ -1,13 +1,24 @@
+import type { SkillIconId } from "../components/TechIcon";
+
 export type BilingualList = {
   fr: string[];
   en: string[];
 };
 
-export interface SkillGroup {
+export interface HardSkill {
   id: string;
-  titleKey: string;
+  name: string;
+  icon: SkillIconId;
+  shortKey: string;
   descKey: string;
-  items: BilingualList;
+}
+
+export interface SoftSkill {
+  id: string;
+  icon: SkillIconId;
+  titleKey: string;
+  shortKey: string;
+  descKey: string;
 }
 
 export interface AiPillar {
@@ -56,33 +67,149 @@ export const PROFILE = {
   domain: "sulivanportefolio.live",
 } as const;
 
-export const SKILL_GROUPS: SkillGroup[] = [
+export const HARD_SKILLS: HardSkill[] = [
   {
-    id: "software-web",
-    titleKey: "skill_group_1_title",
-    descKey: "skill_group_1_desc",
-    items: {
-      fr: ["TypeScript", "JavaScript (ES6+)", "React", "Node.js", "Java", "HTML5 / CSS3"],
-      en: ["TypeScript", "JavaScript (ES6+)", "React", "Node.js", "Java", "HTML5 / CSS3"],
-    },
+    id: "java",
+    name: "Java",
+    icon: "java",
+    shortKey: "hs_java_short",
+    descKey: "hs_java_desc",
   },
   {
-    id: "systems-data",
-    titleKey: "skill_group_2_title",
-    descKey: "skill_group_2_desc",
-    items: {
-      fr: ["SQL (Modélisation & requêtes)", "Docker", "Linux (Système & services)", "Bash / Shell"],
-      en: ["SQL (Modeling & queries)", "Docker", "Linux (Systems & services)", "Bash / Shell"],
-    },
+    id: "javascript",
+    name: "JavaScript",
+    icon: "javascript",
+    shortKey: "hs_js_short",
+    descKey: "hs_js_desc",
   },
   {
-    id: "workflow-automation",
-    titleKey: "skill_group_3_title",
-    descKey: "skill_group_3_desc",
-    items: {
-      fr: ["Git", "GitHub & GitLab", "n8n (Orchestration)", "Vite", "API REST & Intégration IA"],
-      en: ["Git", "GitHub & GitLab", "n8n (Orchestration)", "Vite", "REST APIs & AI Integration"],
-    },
+    id: "typescript",
+    name: "TypeScript",
+    icon: "typescript",
+    shortKey: "hs_ts_short",
+    descKey: "hs_ts_desc",
+  },
+  {
+    id: "react",
+    name: "React",
+    icon: "react",
+    shortKey: "hs_react_short",
+    descKey: "hs_react_desc",
+  },
+  {
+    id: "nodejs",
+    name: "Node.js",
+    icon: "nodejs",
+    shortKey: "hs_node_short",
+    descKey: "hs_node_desc",
+  },
+  {
+    id: "html",
+    name: "HTML5",
+    icon: "html",
+    shortKey: "hs_html_short",
+    descKey: "hs_html_desc",
+  },
+  {
+    id: "css",
+    name: "CSS3",
+    icon: "css",
+    shortKey: "hs_css_short",
+    descKey: "hs_css_desc",
+  },
+  {
+    id: "sql",
+    name: "SQL",
+    icon: "sql",
+    shortKey: "hs_sql_short",
+    descKey: "hs_sql_desc",
+  },
+  {
+    id: "docker",
+    name: "Docker",
+    icon: "docker",
+    shortKey: "hs_docker_short",
+    descKey: "hs_docker_desc",
+  },
+  {
+    id: "linux",
+    name: "Linux",
+    icon: "linux",
+    shortKey: "hs_linux_short",
+    descKey: "hs_linux_desc",
+  },
+  {
+    id: "bash",
+    name: "Bash",
+    icon: "bash",
+    shortKey: "hs_bash_short",
+    descKey: "hs_bash_desc",
+  },
+  {
+    id: "n8n",
+    name: "n8n",
+    icon: "n8n",
+    shortKey: "hs_n8n_short",
+    descKey: "hs_n8n_desc",
+  },
+  {
+    id: "git",
+    name: "Git",
+    icon: "git",
+    shortKey: "hs_git_short",
+    descKey: "hs_git_desc",
+  },
+  {
+    id: "github",
+    name: "GitHub / GitLab",
+    icon: "github",
+    shortKey: "hs_github_short",
+    descKey: "hs_github_desc",
+  },
+];
+
+export const SOFT_SKILLS: SoftSkill[] = [
+  {
+    id: "communication",
+    icon: "soft_communication",
+    titleKey: "ss_1_title",
+    shortKey: "ss_1_short",
+    descKey: "ss_1_desc",
+  },
+  {
+    id: "patience",
+    icon: "soft_patience",
+    titleKey: "ss_2_title",
+    shortKey: "ss_2_short",
+    descKey: "ss_2_desc",
+  },
+  {
+    id: "listening",
+    icon: "soft_listening",
+    titleKey: "ss_3_title",
+    shortKey: "ss_3_short",
+    descKey: "ss_3_desc",
+  },
+  {
+    id: "teamwork",
+    icon: "soft_teamwork",
+    titleKey: "ss_4_title",
+    shortKey: "ss_4_short",
+    descKey: "ss_4_desc",
+  },
+  {
+    id: "autonomy",
+    icon: "soft_autonomy",
+    titleKey: "ss_5_title",
+    shortKey: "ss_5_short",
+    descKey: "ss_5_desc",
+  },
+  {
+    id: "curiosity",
+    icon: "soft_curiosity",
+    titleKey: "ss_6_title",
+    shortKey: "ss_6_short",
+    descKey: "ss_6_desc",
   },
 ];
 
