@@ -46,7 +46,7 @@ export const fr = {
   home_projects_index: "02 / Réalisations",
   home_projects_title: "Projets sélectionnés",
   home_projects_lead:
-    "Trois contextes complémentaires : environnement IT d'entreprise, hackathon national sous contrainte de temps et conception web académique.",
+    "Quatre contextes complémentaires : projet personnel déployé en production, environnement IT d'entreprise, hackathon national et conception web académique.",
   home_projects_all_link: "Voir tous les projets et l'analyse détaillée",
 
   // Home & About — Applied AI Section
@@ -82,7 +82,7 @@ export const fr = {
   projects_eyebrow: "Travaux & Études de cas",
   projects_h1: "Réalisations logicielles et dépôts sources.",
   projects_subtitle:
-    "Présentation factuelle des projets menés en entreprise, en hackathon et au cours du BUT Informatique, suivie de l'index complet de mes dépôts publics.",
+    "Présentation factuelle de mes sites personnels déployés, travaux menés en entreprise, en hackathon et au cours du BUT Informatique, suivie de l'index complet de mes dépôts publics.",
   projects_cases_index: "01 / Études de cas",
   projects_cases_title: "Projets détaillés",
   projects_cases_lead:
@@ -97,6 +97,19 @@ export const fr = {
   project_result_label: "Livrables & résultats",
   project_reflection_label: "Enseignements techniques",
   project_external_link: "Consulter le site déployé",
+
+  project_4_category: "Projet personnel · Site déployé",
+  project_4_title: "lens.suliverse.fr — Carnet & galerie photographique",
+  project_4_summary:
+    "Conception et déploiement d'un portfolio photographique personnel alimenté dynamiquement via l'API Google Drive, fait main et sans traceur (rue, nuit, animalier et macro).",
+  project_4_context:
+    "Projet personnel mené en autonomie complète pour publier mes séries photographiques sur un sous-domaine dédié (lens.suliverse.fr), en exploitant Google Drive comme back-office distant via son API.",
+  project_4_role:
+    "Intégration de l'API Google Drive pour synchroniser et afficher automatiquement les clichés sans redéploiement du code, architecture front-end sous Vite, grille Masonry desktop et carrousel mobile, filtres thématiques et visionneuse native <dialog> avec métadonnées EXIF.",
+  project_4_result:
+    "Galerie dynamique administrable directement depuis Google Drive, rapide en production, accessible au clavier (navigation, modale, liens d'évitement) et respectueuse de la vie privée (zéro traceur).",
+  project_4_reflection:
+    "Mise en pratique concrète de l'intégration d'une API externe (Google Drive API : requêtage, structuration des flux médias, gestion du chargement progressif et des cas de repli) au service d'une interface sobre.",
 
   project_3_category: "Stage en entreprise · IT",
   project_3_title: "Outils internes & automatisation — Militzer & Munch",

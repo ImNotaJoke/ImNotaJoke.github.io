@@ -65,6 +65,7 @@ export const PROFILE = {
   photoPath: "/img/photo.jpg",
   formspreeEndpoint: "https://formspree.io/f/mrbonqdp",
   domain: "sulivanportefolio.live",
+  lensUrl: "https://lens.suliverse.fr",
 } as const;
 
 export const HARD_SKILLS: HardSkill[] = [
@@ -258,8 +259,25 @@ export const AI_PILLARS: AiPillar[] = [
 
 export const FEATURED_PROJECTS: ProjectCase[] = [
   {
-    id: "militzer-munch",
+    id: "lens-suliverse",
     index: "01",
+    year: "2026",
+    categoryKey: "project_4_category",
+    titleKey: "project_4_title",
+    summaryKey: "project_4_summary",
+    contextKey: "project_4_context",
+    roleKey: "project_4_role",
+    outcomeKey: "project_4_result",
+    reflectionKey: "project_4_reflection",
+    stack: {
+      fr: ["Google Drive API", "Vite", "JavaScript / TypeScript", "HTML5 (<dialog>)", "CSS3 Masonry"],
+      en: ["Google Drive API", "Vite", "JavaScript / TypeScript", "HTML5 (<dialog>)", "CSS3 Masonry"],
+    },
+    externalUrl: "https://lens.suliverse.fr",
+  },
+  {
+    id: "militzer-munch",
+    index: "02",
     year: "2026",
     categoryKey: "project_3_category",
     titleKey: "project_3_title",
@@ -275,7 +293,7 @@ export const FEATURED_PROJECTS: ProjectCase[] = [
   },
   {
     id: "nuit-info",
-    index: "02",
+    index: "03",
     year: "2025",
     categoryKey: "project_2_category",
     titleKey: "project_2_title",
@@ -292,7 +310,7 @@ export const FEATURED_PROJECTS: ProjectCase[] = [
   },
   {
     id: "sae-rdb",
-    index: "03",
+    index: "04",
     year: "2024",
     categoryKey: "project_1_category",
     titleKey: "project_1_title",

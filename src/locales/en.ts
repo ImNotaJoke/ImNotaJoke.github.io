@@ -48,7 +48,7 @@ export const en: Record<TranslationKey, string> = {
   home_projects_index: "02 / Selected Work",
   home_projects_title: "Featured projects",
   home_projects_lead:
-    "Three distinct environments: corporate IT operations, an overnight national hackathon, and academic web engineering.",
+    "Four distinct contexts: a live personal production site, corporate IT operations, an overnight national hackathon, and academic web engineering.",
   home_projects_all_link: "Read full case studies and repository index",
 
   // Home & About — Applied AI Section
@@ -84,7 +84,7 @@ export const en: Record<TranslationKey, string> = {
   projects_eyebrow: "Work & Case Studies",
   projects_h1: "Software projects and public repositories.",
   projects_subtitle:
-    "Factual overview of projects delivered during my corporate IT internship, hackathon participation, and university coursework, followed by my live GitHub index.",
+    "Factual overview of my live personal deployments, corporate IT internship work, hackathon participation, and university coursework, followed by my live GitHub index.",
   projects_cases_index: "01 / Case Studies",
   projects_cases_title: "Detailed projects",
   projects_cases_lead:
@@ -99,6 +99,19 @@ export const en: Record<TranslationKey, string> = {
   project_result_label: "Deliverables & outcomes",
   project_reflection_label: "Technical takeaways",
   project_external_link: "Visit live deployment",
+
+  project_4_category: "Personal Project · Live Site",
+  project_4_title: "lens.suliverse.fr — Personal Photography Portfolio",
+  project_4_summary:
+    "Design and deployment of a custom, tracker-free photography portfolio dynamically powered by the Google Drive API (street, night, wildlife, and macro photography).",
+  project_4_context:
+    "Self-directed personal project built to publish my photographic series on a dedicated subdomain (lens.suliverse.fr), leveraging Google Drive as a remote headless media backend through its official API.",
+  project_4_role:
+    "Google Drive API integration to fetch and synchronize photo collections automatically without redeploying code, Vite front-end architecture, desktop Masonry grid and mobile carousel, dynamic theme filters, and a native <dialog> lightbox displaying EXIF metadata.",
+  project_4_result:
+    "Dynamic gallery managed directly from a Google Drive folder, fast in production, fully keyboard-accessible (skip links, focus management, modal navigation), and free of tracking scripts.",
+  project_4_reflection:
+    "Hands-on integration of a third-party REST service (Google Drive API: request handling, media stream formatting, progressive image loading, and graceful fallbacks) paired with a clean editorial UI.",
 
   project_3_category: "Corporate Internship · IT",
   project_3_title: "Internal Tooling & Automation — Militzer & Munch",

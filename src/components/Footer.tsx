@@ -55,6 +55,15 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a
+                  href={PROFILE.lensUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  lens.suliverse.fr ↗
+                </a>
+              </li>
+              <li>
                 <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a>
               </li>
               <li>
